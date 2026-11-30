@@ -10,12 +10,12 @@
    "live": true
   },
   "BBDC4": {
-   "price": 16.05,
-   "chgPct": 1.39,
+   "price": 16.07,
+   "chgPct": 1.52,
    "prevClose": 15.83,
    "day": "2026-11-27",
-   "at": 1795821264000,
-   "src": "B3",
+   "at": 1795813557000,
+   "src": "Yahoo Finance",
    "live": true
   },
   "FESA4": {
@@ -82,6 +82,15 @@
    "live": true
   }
  },
- "updatedAt": 1795821269389,
- "failed": []
+ "updatedAt": 1796043618412,
+ "failed": [
+  "AURE3",
+  "FESA4",
+  "GMAT3",
+  "KLBN11",
+  "LREN3",
+  "NATU3",
+  "POMO4",
+  "SAPR4"
+ ]
 }
