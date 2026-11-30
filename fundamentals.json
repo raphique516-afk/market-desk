@@ -1,5 +1,5 @@
 {
- "updatedAt": 1795433330324,
+ "updatedAt": 1796038816318,
  "companies": {
   "AURE3": {
    "issuer": "AURE",
@@ -675,42 +675,6 @@
      "perShare": 0.085,
      "isin": "BRPOMOACNPR7",
      "relatedTo": "Anual/2026"
-    },
-    {
-     "type": "DIVIDENDO",
-     "approved": "17/11/2025",
-     "lastDateWith": "24/11/2025",
-     "paid": "15/12/2025",
-     "perShare": 0.69,
-     "isin": "BRPOMOACNOR0",
-     "relatedTo": "Anual/2025"
-    },
-    {
-     "type": "JRS CAP PROPRIO",
-     "approved": "17/11/2025",
-     "lastDateWith": "24/11/2025",
-     "paid": "15/12/2025",
-     "perShare": 0.09,
-     "isin": "BRPOMOACNOR0",
-     "relatedTo": "Anual/2025"
-    },
-    {
-     "type": "DIVIDENDO",
-     "approved": "17/11/2025",
-     "lastDateWith": "24/11/2025",
-     "paid": "15/12/2025",
-     "perShare": 0.69,
-     "isin": "BRPOMOACNPR7",
-     "relatedTo": "Anual/2025"
-    },
-    {
-     "type": "JRS CAP PROPRIO",
-     "approved": "17/11/2025",
-     "lastDateWith": "24/11/2025",
-     "paid": "15/12/2025",
-     "perShare": 0.09,
-     "isin": "BRPOMOACNPR7",
-     "relatedTo": "Anual/2025"
     }
    ],
    "keys": [
