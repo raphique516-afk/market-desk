@@ -1,6 +1,7 @@
 name: Live quotes
 # GitHub runs scheduled workflows roughly once an hour at best, so each run loops
-# internally and refreshes quotes.json every 15 minutes until the next run takes over.
+# internally and refreshes quotes.json every 15 minutes for up to ~5.5 hours (until 18:30 SP),
+# so a single run that GitHub does start covers most of the session.
 on:
   schedule:
     - cron: "2,22,42 12-21 * * 1-5"   # several chances an hour; GitHub skips many scheduled runs
@@ -17,7 +18,7 @@ concurrency:
 jobs:
   quotes:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -27,7 +28,7 @@ jobs:
         run: |
           git config user.name "market-desk-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for round in 1 2 3 4 5; do
+          for round in $(seq 1 22); do
             git pull -q --rebase origin main || true
             node tools/quotes.mjs || true
             git add quotes.json
@@ -36,6 +37,6 @@ jobs:
               for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
             fi
             hour=$(TZ=America/Sao_Paulo date +%H%M)
-            if [ "$round" = 5 ] || [ "$hour" -ge 1830 ] || [ "$hour" -lt 0950 ]; then break; fi
+            if [ "$round" = 22 ] || [ "$hour" -ge 1830 ] || [ "$hour" -lt 0950 ]; then break; fi
             sleep 900
           done
