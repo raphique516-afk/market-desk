@@ -28,6 +28,8 @@ jobs:
         run: |
           git config user.name "market-desk-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # A run GitHub starts before the open waits for it instead of exiting.
+          while [ "$(TZ=America/Sao_Paulo date +%H%M)" -ge 0800 ] && [ "$(TZ=America/Sao_Paulo date +%H%M)" -lt 0958 ]; do sleep 120; done
           for round in $(seq 1 22); do
             git pull -q --rebase origin main || true
             node tools/quotes.mjs || true
