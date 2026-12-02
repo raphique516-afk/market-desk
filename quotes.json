@@ -5,25 +5,25 @@
    "chgPct": -2.75,
    "prevClose": 12.73,
    "day": "2026-12-02",
-   "at": 1796237776000,
+   "at": 1796238684000,
    "src": "B3",
    "live": true
   },
   "BBDC4": {
-   "price": 15.1,
-   "chgPct": -1.98,
+   "price": 15.07,
+   "chgPct": -2.17,
    "prevClose": 15.4,
    "day": "2026-12-02",
-   "at": 1796237777000,
+   "at": 1796238685000,
    "src": "B3",
    "live": true
   },
   "FESA4": {
-   "price": 4.78,
-   "chgPct": -4.59,
+   "price": 4.79,
+   "chgPct": -4.39,
    "prevClose": 5.01,
    "day": "2026-12-02",
-   "at": 1796237778000,
+   "at": 1796238686000,
    "src": "B3",
    "live": true
   },
@@ -32,56 +32,56 @@
    "chgPct": -2.2,
    "prevClose": 4.55,
    "day": "2026-12-02",
-   "at": 1796237778000,
+   "at": 1796238686000,
    "src": "B3",
    "live": true
   },
   "KLBN11": {
-   "price": 16.22,
-   "chgPct": -2.29,
+   "price": 16.21,
+   "chgPct": -2.35,
    "prevClose": 16.6,
    "day": "2026-12-02",
-   "at": 1796237779000,
+   "at": 1796238687000,
    "src": "B3",
    "live": true
   },
   "LREN3": {
-   "price": 9.68,
-   "chgPct": -2.22,
+   "price": 9.69,
+   "chgPct": -2.12,
    "prevClose": 9.9,
    "day": "2026-12-02",
-   "at": 1796237779000,
+   "at": 1796238687000,
    "src": "B3",
    "live": true
   },
   "NATU3": {
-   "price": 4.3,
-   "chgPct": -2.49,
+   "price": 4.32,
+   "chgPct": -2.04,
    "prevClose": 4.41,
    "day": "2026-12-02",
-   "at": 1796237780000,
+   "at": 1796238688000,
    "src": "B3",
    "live": true
   },
   "POMO4": {
-   "price": 3.5,
-   "chgPct": -2.51,
+   "price": 3.52,
+   "chgPct": -1.95,
    "prevClose": 3.59,
    "day": "2026-12-02",
-   "at": 1796237780000,
+   "at": 1796238688000,
    "src": "B3",
    "live": true
   },
   "SAPR4": {
-   "price": 6.92,
-   "chgPct": 0.44,
+   "price": 6.93,
+   "chgPct": 0.58,
    "prevClose": 6.89,
    "day": "2026-12-02",
-   "at": 1796237781000,
+   "at": 1796238689000,
    "src": "B3",
    "live": true
   }
  },
- "updatedAt": 1796237782008,
+ "updatedAt": 1796238690107,
  "failed": []
 }
