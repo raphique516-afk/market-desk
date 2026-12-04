@@ -5,52 +5,52 @@
    "chgPct": -3.41,
    "prevClose": 12.3,
    "day": "2026-12-04",
-   "at": 1796419113000,
+   "at": 1796420020000,
    "src": "B3",
    "live": true
   },
   "BBDC4": {
-   "price": 14.36,
-   "chgPct": -1.31,
+   "price": 14.34,
+   "chgPct": -1.44,
    "prevClose": 14.55,
    "day": "2026-12-04",
-   "at": 1796419114000,
+   "at": 1796420021000,
    "src": "B3",
    "live": true
   },
   "FESA4": {
-   "price": 4.77,
-   "chgPct": 3.02,
+   "price": 4.76,
+   "chgPct": 2.81,
    "prevClose": 4.63,
    "day": "2026-12-04",
-   "at": 1796419114000,
+   "at": 1796420022000,
    "src": "B3",
    "live": true
   },
   "GMAT3": {
-   "price": 4.18,
-   "chgPct": -2.79,
+   "price": 4.19,
+   "chgPct": -2.56,
    "prevClose": 4.3,
    "day": "2026-12-04",
-   "at": 1796419115000,
+   "at": 1796420022000,
    "src": "B3",
    "live": true
   },
   "KLBN11": {
-   "price": 15.58,
-   "chgPct": -1.58,
+   "price": 15.62,
+   "chgPct": -1.33,
    "prevClose": 15.83,
    "day": "2026-12-04",
-   "at": 1796419115000,
+   "at": 1796420023000,
    "src": "B3",
    "live": true
   },
   "LREN3": {
-   "price": 8.96,
-   "chgPct": -1.65,
+   "price": 8.95,
+   "chgPct": -1.76,
    "prevClose": 9.11,
    "day": "2026-12-04",
-   "at": 1796419116000,
+   "at": 1796420024000,
    "src": "B3",
    "live": true
   },
@@ -59,16 +59,16 @@
    "chgPct": -4.07,
    "prevClose": 4.18,
    "day": "2026-12-04",
-   "at": 1796419117000,
+   "at": 1796420024000,
    "src": "B3",
    "live": true
   },
   "POMO4": {
-   "price": 3.18,
-   "chgPct": -6.74,
+   "price": 3.16,
+   "chgPct": -7.33,
    "prevClose": 3.41,
    "day": "2026-12-04",
-   "at": 1796419117000,
+   "at": 1796420025000,
    "src": "B3",
    "live": true
   },
@@ -77,11 +77,11 @@
    "chgPct": 1.33,
    "prevClose": 6.75,
    "day": "2026-12-04",
-   "at": 1796419118000,
+   "at": 1796420025000,
    "src": "B3",
    "live": true
   }
  },
- "updatedAt": 1796419118842,
+ "updatedAt": 1796420026339,
  "failed": []
 }
