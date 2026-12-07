@@ -1,29 +1,29 @@
 {
  "quotes": {
   "AURE3": {
-   "price": 11.92,
-   "chgPct": 0.34,
+   "price": 11.88,
+   "chgPct": 0,
    "prevClose": 11.88,
    "day": "2026-12-07",
-   "at": 1796675610000,
+   "at": 1796676517000,
    "src": "B3",
    "live": true
   },
   "BBDC4": {
-   "price": 14.07,
-   "chgPct": -1.88,
+   "price": 14.05,
+   "chgPct": -2.02,
    "prevClose": 14.34,
    "day": "2026-12-07",
-   "at": 1796675610000,
+   "at": 1796676517000,
    "src": "B3",
    "live": true
   },
   "FESA4": {
-   "price": 4.76,
-   "chgPct": 0,
+   "price": 4.75,
+   "chgPct": -0.21,
    "prevClose": 4.76,
    "day": "2026-12-07",
-   "at": 1796675611000,
+   "at": 1796676518000,
    "src": "B3",
    "live": true
   },
@@ -32,25 +32,25 @@
    "chgPct": 1.19,
    "prevClose": 4.19,
    "day": "2026-12-07",
-   "at": 1796675611000,
+   "at": 1796676518000,
    "src": "B3",
    "live": true
   },
   "KLBN11": {
-   "price": 15.42,
-   "chgPct": -1.28,
+   "price": 15.4,
+   "chgPct": -1.41,
    "prevClose": 15.62,
    "day": "2026-12-07",
-   "at": 1796675612000,
+   "at": 1796676519000,
    "src": "B3",
    "live": true
   },
   "LREN3": {
-   "price": 8.89,
-   "chgPct": -0.67,
+   "price": 8.87,
+   "chgPct": -0.89,
    "prevClose": 8.95,
    "day": "2026-12-07",
-   "at": 1796675612000,
+   "at": 1796676519000,
    "src": "B3",
    "live": true
   },
@@ -59,29 +59,29 @@
    "chgPct": 6.48,
    "prevClose": 4.01,
    "day": "2026-12-07",
-   "at": 1796675613000,
+   "at": 1796676520000,
    "src": "B3",
    "live": true
   },
   "POMO4": {
-   "price": 3.17,
-   "chgPct": 0.32,
+   "price": 3.18,
+   "chgPct": 0.63,
    "prevClose": 3.16,
    "day": "2026-12-07",
-   "at": 1796675614000,
+   "at": 1796676521000,
    "src": "B3",
    "live": true
   },
   "SAPR4": {
-   "price": 6.69,
-   "chgPct": -2.19,
+   "price": 6.67,
+   "chgPct": -2.49,
    "prevClose": 6.84,
    "day": "2026-12-07",
-   "at": 1796675614000,
+   "at": 1796676521000,
    "src": "B3",
    "live": true
   }
  },
- "updatedAt": 1796675615071,
+ "updatedAt": 1796676522215,
  "failed": []
 }
