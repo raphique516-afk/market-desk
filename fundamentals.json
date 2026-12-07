@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796038816318,
+ "updatedAt": 1796643522858,
  "companies": {
   "AURE3": {
    "issuer": "AURE",
@@ -37,6 +37,24 @@
     "total": 11196864781
    },
    "cashDividends": [
+    {
+     "type": "JRS CAP PROPRIO",
+     "approved": "18/12/2025",
+     "lastDateWith": "01/12/2026",
+     "paid": "04/01/2027",
+     "perShare": 0.017249826,
+     "isin": "BRBBDCACNOR1",
+     "relatedTo": "Mensal/2026"
+    },
+    {
+     "type": "JRS CAP PROPRIO",
+     "approved": "18/12/2025",
+     "lastDateWith": "01/12/2026",
+     "paid": "04/01/2027",
+     "perShare": 0.018974809,
+     "isin": "BRBBDCACNPR8",
+     "relatedTo": "Mensal/2026"
+    },
     {
      "type": "JRS CAP PROPRIO",
      "approved": "18/12/2025",
@@ -306,24 +324,6 @@
      "perShare": 0.386309823,
      "isin": "BRBBDCACNPR8",
      "relatedTo": "Complementar/2025"
-    },
-    {
-     "type": "JRS CAP PROPRIO",
-     "approved": "05/12/2024",
-     "lastDateWith": "01/12/2025",
-     "paid": "02/01/2026",
-     "perShare": 0.017249826,
-     "isin": "BRBBDCACNOR1",
-     "relatedTo": "Mensal/2025"
-    },
-    {
-     "type": "JRS CAP PROPRIO",
-     "approved": "05/12/2024",
-     "lastDateWith": "01/12/2025",
-     "paid": "02/01/2026",
-     "perShare": 0.018974809,
-     "isin": "BRBBDCACNPR8",
-     "relatedTo": "Mensal/2025"
     }
    ],
    "keys": [
