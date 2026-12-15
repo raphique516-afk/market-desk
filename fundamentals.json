@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796643522858,
+ "updatedAt": 1797321311041,
  "companies": {
   "AURE3": {
    "issuer": "AURE",
@@ -573,15 +573,6 @@
      "perShare": 0.222698,
      "isin": "BRLRENACNOR1",
      "relatedTo": "1º Trimestre/2026"
-    },
-    {
-     "type": "JRS CAP PROPRIO",
-     "approved": "08/12/2025",
-     "lastDateWith": "11/12/2025",
-     "paid": "13/01/2026",
-     "perShare": 0.227784,
-     "isin": "BRLRENACNOR1",
-     "relatedTo": "4º Trimestre/2025"
     }
    ],
    "keys": [
