@@ -1,20 +1,20 @@
 {
  "quotes": {
   "AURE3": {
-   "price": 11.65,
-   "chgPct": -0.68,
+   "price": 11.69,
+   "chgPct": -0.34,
    "prevClose": 11.73,
    "day": "2026-12-16",
-   "at": 1797433243000,
+   "at": 1797434289000,
    "src": "B3",
    "live": true
   },
   "BBDC4": {
-   "price": 13.7,
-   "chgPct": 1.56,
+   "price": 13.64,
+   "chgPct": 1.11,
    "prevClose": 13.49,
    "day": "2026-12-16",
-   "at": 1797433264000,
+   "at": 1797434290000,
    "src": "B3",
    "live": true
   },
@@ -23,65 +23,65 @@
    "chgPct": 0.45,
    "prevClose": 4.48,
    "day": "2026-12-16",
-   "at": 1797433284000,
+   "at": 1797434290000,
    "src": "B3",
    "live": true
   },
   "GMAT3": {
-   "price": 4.06,
-   "chgPct": 0,
+   "price": 4.05,
+   "chgPct": -0.25,
    "prevClose": 4.06,
    "day": "2026-12-16",
-   "at": 1797433304000,
+   "at": 1797434291000,
    "src": "B3",
    "live": true
   },
   "KLBN11": {
-   "price": 13.66,
-   "chgPct": 0.44,
+   "price": 13.67,
+   "chgPct": 0.51,
    "prevClose": 13.6,
    "day": "2026-12-16",
-   "at": 1797433324000,
+   "at": 1797434292000,
    "src": "B3",
    "live": true
   },
   "LREN3": {
-   "price": 8.76,
-   "chgPct": -0.45,
+   "price": 8.66,
+   "chgPct": -1.59,
    "prevClose": 8.8,
    "day": "2026-12-16",
-   "at": 1797433345000,
+   "at": 1797434292000,
    "src": "B3",
    "live": true
   },
   "NATU3": {
-   "price": 3.98,
-   "chgPct": 0,
+   "price": 3.96,
+   "chgPct": -0.5,
    "prevClose": 3.98,
    "day": "2026-12-16",
-   "at": 1797433365000,
+   "at": 1797434293000,
    "src": "B3",
    "live": true
   },
   "POMO4": {
-   "price": 3.05,
-   "chgPct": 1.33,
+   "price": 3.06,
+   "chgPct": 1.66,
    "prevClose": 3.01,
    "day": "2026-12-16",
-   "at": 1797433386000,
+   "at": 1797434293000,
    "src": "B3",
    "live": true
   },
   "SAPR4": {
-   "price": 6.58,
-   "chgPct": -0.15,
+   "price": 6.57,
+   "chgPct": -0.3,
    "prevClose": 6.59,
    "day": "2026-12-16",
-   "at": 1797433386000,
+   "at": 1797434294000,
    "src": "B3",
    "live": true
   }
  },
- "updatedAt": 1797433387355,
+ "updatedAt": 1797434295100,
  "failed": []
 }
