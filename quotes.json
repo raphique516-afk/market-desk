@@ -1,20 +1,20 @@
 {
  "quotes": {
   "AURE3": {
-   "price": 11.83,
-   "chgPct": -0.59,
+   "price": 11.87,
+   "chgPct": -0.25,
    "prevClose": 11.9,
    "day": "2026-12-17",
-   "at": 1797522319000,
+   "at": 1797523227000,
    "src": "B3",
    "live": true
   },
   "BBDC4": {
-   "price": 14.23,
-   "chgPct": 3.04,
+   "price": 14.26,
+   "chgPct": 3.26,
    "prevClose": 13.81,
    "day": "2026-12-17",
-   "at": 1797522320000,
+   "at": 1797523228000,
    "src": "B3",
    "live": true
   },
@@ -23,43 +23,43 @@
    "chgPct": 0.22,
    "prevClose": 4.61,
    "day": "2026-12-17",
-   "at": 1797522320000,
+   "at": 1797523229000,
    "src": "B3",
    "live": true
   },
   "GMAT3": {
-   "price": 4.21,
-   "chgPct": 1.69,
+   "price": 4.22,
+   "chgPct": 1.93,
    "prevClose": 4.14,
    "day": "2026-12-17",
-   "at": 1797522321000,
+   "at": 1797523229000,
    "src": "B3",
    "live": true
   },
   "KLBN11": {
-   "price": 13.79,
-   "chgPct": -0.58,
+   "price": 13.82,
+   "chgPct": -0.36,
    "prevClose": 13.87,
    "day": "2026-12-17",
-   "at": 1797522322000,
+   "at": 1797523230000,
    "src": "B3",
    "live": true
   },
   "LREN3": {
-   "price": 8.9,
-   "chgPct": 0,
+   "price": 8.93,
+   "chgPct": 0.34,
    "prevClose": 8.9,
    "day": "2026-12-17",
-   "at": 1797522322000,
+   "at": 1797523231000,
    "src": "B3",
    "live": true
   },
   "NATU3": {
-   "price": 4.15,
-   "chgPct": 4.01,
+   "price": 4.17,
+   "chgPct": 4.51,
    "prevClose": 3.99,
    "day": "2026-12-17",
-   "at": 1797522323000,
+   "at": 1797523231000,
    "src": "B3",
    "live": true
   },
@@ -68,7 +68,7 @@
    "chgPct": 0.98,
    "prevClose": 3.05,
    "day": "2026-12-17",
-   "at": 1797522323000,
+   "at": 1797523232000,
    "src": "B3",
    "live": true
   },
@@ -77,11 +77,11 @@
    "chgPct": 0,
    "prevClose": 6.65,
    "day": "2026-12-17",
-   "at": 1797522324000,
+   "at": 1797523232000,
    "src": "B3",
    "live": true
   }
  },
- "updatedAt": 1797522325063,
+ "updatedAt": 1797523233457,
  "failed": []
 }
