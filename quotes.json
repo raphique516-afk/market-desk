@@ -1,65 +1,65 @@
 {
  "quotes": {
   "AURE3": {
-   "price": 11.85,
-   "chgPct": 0.08,
+   "price": 11.84,
+   "chgPct": 0,
    "prevClose": 11.84,
    "day": "2026-12-18",
-   "at": 1797626916000,
+   "at": 1797627823000,
    "src": "B3",
    "live": true
   },
   "BBDC4": {
-   "price": 14.2,
-   "chgPct": 0.71,
+   "price": 14.19,
+   "chgPct": 0.64,
    "prevClose": 14.1,
    "day": "2026-12-18",
-   "at": 1797626917000,
+   "at": 1797627824000,
    "src": "B3",
    "live": true
   },
   "FESA4": {
-   "price": 4.55,
-   "chgPct": 0.44,
+   "price": 4.54,
+   "chgPct": 0.22,
    "prevClose": 4.53,
    "day": "2026-12-18",
-   "at": 1797626917000,
+   "at": 1797627824000,
    "src": "B3",
    "live": true
   },
   "GMAT3": {
-   "price": 4.26,
-   "chgPct": 2.16,
+   "price": 4.22,
+   "chgPct": 1.2,
    "prevClose": 4.17,
    "day": "2026-12-18",
-   "at": 1797626918000,
+   "at": 1797627825000,
    "src": "B3",
    "live": true
   },
   "KLBN11": {
-   "price": 13.71,
-   "chgPct": -0.87,
+   "price": 13.7,
+   "chgPct": -0.94,
    "prevClose": 13.83,
    "day": "2026-12-18",
-   "at": 1797626919000,
+   "at": 1797627826000,
    "src": "B3",
    "live": true
   },
   "LREN3": {
-   "price": 8.96,
-   "chgPct": 2.4,
+   "price": 8.95,
+   "chgPct": 2.29,
    "prevClose": 8.75,
    "day": "2026-12-18",
-   "at": 1797626919000,
+   "at": 1797627826000,
    "src": "B3",
    "live": true
   },
   "NATU3": {
-   "price": 4.15,
-   "chgPct": 2.22,
+   "price": 4.17,
+   "chgPct": 2.71,
    "prevClose": 4.06,
    "day": "2026-12-18",
-   "at": 1797626920000,
+   "at": 1797627827000,
    "src": "B3",
    "live": true
   },
@@ -68,20 +68,20 @@
    "chgPct": 0.33,
    "prevClose": 3.04,
    "day": "2026-12-18",
-   "at": 1797626920000,
+   "at": 1797627827000,
    "src": "B3",
    "live": true
   },
   "SAPR4": {
-   "price": 6.53,
-   "chgPct": -1.8,
+   "price": 6.54,
+   "chgPct": -1.65,
    "prevClose": 6.65,
    "day": "2026-12-18",
-   "at": 1797626921000,
+   "at": 1797627828000,
    "src": "B3",
    "live": true
   }
  },
- "updatedAt": 1797626921834,
+ "updatedAt": 1797627828892,
  "failed": []
 }
