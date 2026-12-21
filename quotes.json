@@ -5,25 +5,25 @@
    "chgPct": 1.77,
    "prevClose": 11.88,
    "day": "2026-12-21",
-   "at": 1797884304000,
+   "at": 1797885212000,
    "src": "B3",
    "live": true
   },
   "BBDC4": {
-   "price": 14.25,
-   "chgPct": 0.35,
+   "price": 14.21,
+   "chgPct": 0.07,
    "prevClose": 14.2,
    "day": "2026-12-21",
-   "at": 1797884304000,
+   "at": 1797885212000,
    "src": "B3",
    "live": true
   },
   "FESA4": {
-   "price": 4.62,
-   "chgPct": 2.67,
+   "price": 4.61,
+   "chgPct": 2.44,
    "prevClose": 4.5,
    "day": "2026-12-21",
-   "at": 1797884305000,
+   "at": 1797885213000,
    "src": "B3",
    "live": true
   },
@@ -32,16 +32,16 @@
    "chgPct": -0.7,
    "prevClose": 4.27,
    "day": "2026-12-21",
-   "at": 1797884306000,
+   "at": 1797885213000,
    "src": "B3",
    "live": true
   },
   "KLBN11": {
-   "price": 13.84,
-   "chgPct": 0.8,
+   "price": 13.86,
+   "chgPct": 0.95,
    "prevClose": 13.73,
    "day": "2026-12-21",
-   "at": 1797884306000,
+   "at": 1797885214000,
    "src": "B3",
    "live": true
   },
@@ -50,38 +50,38 @@
    "chgPct": 1.12,
    "prevClose": 8.95,
    "day": "2026-12-21",
-   "at": 1797884307000,
+   "at": 1797885215000,
    "src": "B3",
    "live": true
   },
   "NATU3": {
-   "price": 4.18,
-   "chgPct": -1.18,
+   "price": 4.17,
+   "chgPct": -1.42,
    "prevClose": 4.23,
    "day": "2026-12-21",
-   "at": 1797884308000,
+   "at": 1797885216000,
    "src": "B3",
    "live": true
   },
   "POMO4": {
-   "price": 3.12,
-   "chgPct": 2.63,
+   "price": 3.11,
+   "chgPct": 2.3,
    "prevClose": 3.04,
    "day": "2026-12-21",
-   "at": 1797884308000,
+   "at": 1797885217000,
    "src": "B3",
    "live": true
   },
   "SAPR4": {
-   "price": 6.66,
-   "chgPct": 2.15,
+   "price": 6.67,
+   "chgPct": 2.3,
    "prevClose": 6.52,
    "day": "2026-12-21",
-   "at": 1797884309000,
+   "at": 1797885217000,
    "src": "B3",
    "live": true
   }
  },
- "updatedAt": 1797884309877,
+ "updatedAt": 1797885218515,
  "failed": []
 }
