@@ -5,25 +5,25 @@
    "chgPct": -1.24,
    "prevClose": 12.07,
    "day": "2026-12-22",
-   "at": 1797953420000,
+   "at": 1797954327000,
    "src": "B3",
    "live": true
   },
   "BBDC4": {
-   "price": 13.99,
-   "chgPct": -1.48,
+   "price": 13.97,
+   "chgPct": -1.62,
    "prevClose": 14.2,
    "day": "2026-12-22",
-   "at": 1797953421000,
+   "at": 1797954328000,
    "src": "B3",
    "live": true
   },
   "FESA4": {
-   "price": 4.67,
-   "chgPct": 1.52,
+   "price": 4.62,
+   "chgPct": 0.43,
    "prevClose": 4.6,
    "day": "2026-12-22",
-   "at": 1797953421000,
+   "at": 1797954328000,
    "src": "B3",
    "live": true
   },
@@ -32,56 +32,56 @@
    "chgPct": -0.24,
    "prevClose": 4.25,
    "day": "2026-12-22",
-   "at": 1797953422000,
+   "at": 1797954329000,
    "src": "B3",
    "live": true
   },
   "KLBN11": {
-   "price": 13.74,
-   "chgPct": -0.51,
+   "price": 13.75,
+   "chgPct": -0.43,
    "prevClose": 13.81,
    "day": "2026-12-22",
-   "at": 1797953422000,
+   "at": 1797954330000,
    "src": "B3",
    "live": true
   },
   "LREN3": {
-   "price": 8.81,
-   "chgPct": -2.44,
+   "price": 8.77,
+   "chgPct": -2.88,
    "prevClose": 9.03,
    "day": "2026-12-22",
-   "at": 1797953423000,
+   "at": 1797954330000,
    "src": "B3",
    "live": true
   },
   "NATU3": {
-   "price": 4.02,
-   "chgPct": -2.66,
+   "price": 4.01,
+   "chgPct": -2.91,
    "prevClose": 4.13,
    "day": "2026-12-22",
-   "at": 1797953424000,
+   "at": 1797954331000,
    "src": "B3",
    "live": true
   },
   "POMO4": {
-   "price": 3.09,
-   "chgPct": 0,
+   "price": 3.08,
+   "chgPct": -0.32,
    "prevClose": 3.09,
    "day": "2026-12-22",
-   "at": 1797953424000,
+   "at": 1797954331000,
    "src": "B3",
    "live": true
   },
   "SAPR4": {
-   "price": 6.54,
-   "chgPct": -1.51,
+   "price": 6.55,
+   "chgPct": -1.36,
    "prevClose": 6.64,
    "day": "2026-12-22",
-   "at": 1797953425000,
+   "at": 1797954332000,
    "src": "B3",
    "live": true
   }
  },
- "updatedAt": 1797953425769,
+ "updatedAt": 1797954332746,
  "failed": []
 }
