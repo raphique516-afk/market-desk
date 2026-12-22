@@ -5,25 +5,25 @@
    "chgPct": -1.24,
    "prevClose": 12.07,
    "day": "2026-12-22",
-   "at": 1797954327000,
+   "at": 1797955234000,
    "src": "B3",
    "live": true
   },
   "BBDC4": {
-   "price": 13.97,
-   "chgPct": -1.62,
+   "price": 14.02,
+   "chgPct": -1.27,
    "prevClose": 14.2,
    "day": "2026-12-22",
-   "at": 1797954328000,
+   "at": 1797955235000,
    "src": "B3",
    "live": true
   },
   "FESA4": {
-   "price": 4.62,
-   "chgPct": 0.43,
+   "price": 4.6,
+   "chgPct": 0,
    "prevClose": 4.6,
    "day": "2026-12-22",
-   "at": 1797954328000,
+   "at": 1797955236000,
    "src": "B3",
    "live": true
   },
@@ -32,56 +32,56 @@
    "chgPct": -0.24,
    "prevClose": 4.25,
    "day": "2026-12-22",
-   "at": 1797954329000,
+   "at": 1797955236000,
    "src": "B3",
    "live": true
   },
   "KLBN11": {
-   "price": 13.75,
-   "chgPct": -0.43,
+   "price": 13.71,
+   "chgPct": -0.72,
    "prevClose": 13.81,
    "day": "2026-12-22",
-   "at": 1797954330000,
+   "at": 1797955237000,
    "src": "B3",
    "live": true
   },
   "LREN3": {
-   "price": 8.77,
-   "chgPct": -2.88,
+   "price": 8.8,
+   "chgPct": -2.55,
    "prevClose": 9.03,
    "day": "2026-12-22",
-   "at": 1797954330000,
+   "at": 1797955237000,
    "src": "B3",
    "live": true
   },
   "NATU3": {
-   "price": 4.01,
-   "chgPct": -2.91,
+   "price": 4.02,
+   "chgPct": -2.66,
    "prevClose": 4.13,
    "day": "2026-12-22",
-   "at": 1797954331000,
+   "at": 1797955238000,
    "src": "B3",
    "live": true
   },
   "POMO4": {
-   "price": 3.08,
-   "chgPct": -0.32,
+   "price": 3.09,
+   "chgPct": 0,
    "prevClose": 3.09,
    "day": "2026-12-22",
-   "at": 1797954331000,
+   "at": 1797955238000,
    "src": "B3",
    "live": true
   },
   "SAPR4": {
-   "price": 6.55,
-   "chgPct": -1.36,
+   "price": 6.56,
+   "chgPct": -1.2,
    "prevClose": 6.64,
    "day": "2026-12-22",
-   "at": 1797954332000,
+   "at": 1797955239000,
    "src": "B3",
    "live": true
   }
  },
- "updatedAt": 1797954332746,
+ "updatedAt": 1797955239971,
  "failed": []
 }
