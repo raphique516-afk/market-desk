@@ -1,97 +1,87 @@
 {
  "quotes": {
   "AURE3": {
-   "price": 12.07,
-   "chgPct": 1.6,
-   "prevClose": 11.88,
+   "price": 11.87,
+   "chgPct": -1.66,
+   "prevClose": 12.07,
    "day": "2026-12-22",
-   "at": 1797944330000,
+   "at": 1797946146000,
    "src": "B3",
    "live": true
   },
   "BBDC4": {
-   "price": 14.2,
-   "chgPct": 0,
+   "price": 13.95,
+   "chgPct": -1.76,
    "prevClose": 14.2,
    "day": "2026-12-22",
-   "at": 1797944330000,
+   "at": 1797946146000,
    "src": "B3",
    "live": true
   },
   "FESA4": {
-   "price": 4.6,
-   "chgPct": 2.22,
-   "prevClose": 4.5,
+   "price": 4.64,
+   "chgPct": 0.87,
+   "prevClose": 4.6,
    "day": "2026-12-22",
-   "at": 1797944331000,
+   "at": 1797946147000,
    "src": "B3",
    "live": true
   },
   "GMAT3": {
-   "price": 4.25,
-   "chgPct": -0.47,
-   "prevClose": 4.27,
+   "price": 4.24,
+   "chgPct": -0.24,
+   "prevClose": 4.25,
    "day": "2026-12-22",
-   "at": 1797944331000,
+   "at": 1797946148000,
    "src": "B3",
    "live": true
   },
   "KLBN11": {
-   "price": 13.81,
-   "chgPct": 0.58,
-   "prevClose": 13.73,
+   "price": 13.76,
+   "chgPct": -0.36,
+   "prevClose": 13.81,
    "day": "2026-12-22",
-   "at": 1797944332000,
+   "at": 1797946148000,
    "src": "B3",
    "live": true
   },
   "LREN3": {
-   "price": 9.03,
-   "chgPct": 0.89,
-   "prevClose": 8.95,
+   "price": 8.9,
+   "chgPct": -1.44,
+   "prevClose": 9.03,
    "day": "2026-12-22",
-   "at": 1797944332000,
+   "at": 1797946149000,
    "src": "B3",
    "live": true
   },
   "NATU3": {
-   "price": 4.13,
-   "chgPct": -2.36,
-   "prevClose": 4.23,
+   "price": 4.06,
+   "chgPct": -1.69,
+   "prevClose": 4.13,
    "day": "2026-12-22",
-   "at": 1797944333000,
+   "at": 1797946149000,
    "src": "B3",
    "live": true
   },
   "POMO4": {
-   "price": 3.09,
-   "chgPct": 1.64,
-   "prevClose": 3.04,
+   "price": 3.07,
+   "chgPct": -0.65,
+   "prevClose": 3.09,
    "day": "2026-12-22",
-   "at": 1797944333000,
+   "at": 1797946150000,
    "src": "B3",
    "live": true
   },
   "SAPR4": {
-   "price": 6.64,
-   "chgPct": 1.84,
-   "prevClose": 6.52,
+   "price": 6.59,
+   "chgPct": -0.75,
+   "prevClose": 6.64,
    "day": "2026-12-22",
-   "at": 1797944334000,
+   "at": 1797946150000,
    "src": "B3",
    "live": true
   }
  },
- "updatedAt": 1797945244499,
- "failed": [
-  "AURE3",
-  "BBDC4",
-  "FESA4",
-  "GMAT3",
-  "KLBN11",
-  "LREN3",
-  "NATU3",
-  "POMO4",
-  "SAPR4"
- ]
+ "updatedAt": 1797946151356,
+ "failed": []
 }
