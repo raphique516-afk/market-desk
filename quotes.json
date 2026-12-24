@@ -82,6 +82,16 @@
    "live": true
   }
  },
- "updatedAt": 1798128041397,
- "failed": []
+ "updatedAt": 1798128950688,
+ "failed": [
+  "AURE3",
+  "BBDC4",
+  "FESA4",
+  "GMAT3",
+  "KLBN11",
+  "LREN3",
+  "NATU3",
+  "POMO4",
+  "SAPR4"
+ ]
 }
