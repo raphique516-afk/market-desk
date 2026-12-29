@@ -1,56 +1,56 @@
 {
  "quotes": {
   "AURE3": {
-   "price": 11.79,
-   "chgPct": 0.34,
+   "price": 11.83,
+   "chgPct": 0.68,
    "prevClose": 11.75,
    "day": "2026-12-29",
-   "at": 1798551857000,
+   "at": 1798552764000,
    "src": "B3",
    "live": true
   },
   "BBDC4": {
-   "price": 14.08,
-   "chgPct": 0.3,
+   "price": 14.05,
+   "chgPct": 0.08,
    "prevClose": 14.04,
    "day": "2026-12-29",
-   "at": 1798551858000,
+   "at": 1798552765000,
    "src": "B3",
    "live": true
   },
   "FESA4": {
-   "price": 4.57,
-   "chgPct": 0.24,
+   "price": 4.54,
+   "chgPct": -0.42,
    "prevClose": 4.56,
    "day": "2026-12-29",
-   "at": 1798551858000,
+   "at": 1798552765000,
    "src": "B3",
    "live": true
   },
   "GMAT3": {
-   "price": 4.19,
-   "chgPct": 0.48,
+   "price": 4.23,
+   "chgPct": 1.44,
    "prevClose": 4.17,
    "day": "2026-12-29",
-   "at": 1798551859000,
+   "at": 1798552766000,
    "src": "B3",
    "live": true
   },
   "KLBN11": {
-   "price": 14.04,
-   "chgPct": 1.01,
+   "price": 14.05,
+   "chgPct": 1.08,
    "prevClose": 13.9,
    "day": "2026-12-29",
-   "at": 1798551860000,
+   "at": 1798552766000,
    "src": "B3",
    "live": true
   },
   "LREN3": {
-   "price": 8.5,
-   "chgPct": 0.59,
+   "price": 8.49,
+   "chgPct": 0.47,
    "prevClose": 8.45,
    "day": "2026-12-29",
-   "at": 1798551860000,
+   "at": 1798552767000,
    "src": "B3",
    "live": true
   },
@@ -59,7 +59,7 @@
    "chgPct": 0.78,
    "prevClose": 3.87,
    "day": "2026-12-29",
-   "at": 1798551861000,
+   "at": 1798552768000,
    "src": "B3",
    "live": true
   },
@@ -68,20 +68,20 @@
    "chgPct": 0.98,
    "prevClose": 3.07,
    "day": "2026-12-29",
-   "at": 1798551861000,
+   "at": 1798552768000,
    "src": "B3",
    "live": true
   },
   "SAPR4": {
-   "price": 6.5,
-   "chgPct": -0.15,
+   "price": 6.52,
+   "chgPct": 0.15,
    "prevClose": 6.51,
    "day": "2026-12-29",
-   "at": 1798551862000,
+   "at": 1798552769000,
    "src": "B3",
    "live": true
   }
  },
- "updatedAt": 1798551862753,
+ "updatedAt": 1798552769775,
  "failed": []
 }
