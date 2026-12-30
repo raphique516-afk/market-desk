@@ -1,11 +1,11 @@
 {
  "quotes": {
   "AURE3": {
-   "price": 11.93,
-   "chgPct": 0.68,
+   "price": 11.9,
+   "chgPct": 0.42,
    "prevClose": 11.85,
    "day": "2026-12-30",
-   "at": 1798664633000,
+   "at": 1798665541000,
    "src": "B3",
    "live": true
   },
@@ -14,7 +14,7 @@
    "chgPct": 0.14,
    "prevClose": 14.02,
    "day": "2026-12-30",
-   "at": 1798664634000,
+   "at": 1798665542000,
    "src": "B3",
    "live": true
   },
@@ -23,65 +23,65 @@
    "chgPct": 0.22,
    "prevClose": 4.5,
    "day": "2026-12-30",
-   "at": 1798664634000,
+   "at": 1798665542000,
    "src": "B3",
    "live": true
   },
   "GMAT3": {
-   "price": 4.25,
-   "chgPct": 0.47,
+   "price": 4.28,
+   "chgPct": 1.18,
    "prevClose": 4.23,
    "day": "2026-12-30",
-   "at": 1798664635000,
+   "at": 1798665543000,
    "src": "B3",
    "live": true
   },
   "KLBN11": {
-   "price": 14.14,
-   "chgPct": -0.07,
+   "price": 14.06,
+   "chgPct": -0.64,
    "prevClose": 14.15,
    "day": "2026-12-30",
-   "at": 1798664636000,
+   "at": 1798665543000,
    "src": "B3",
    "live": true
   },
   "LREN3": {
-   "price": 8.55,
-   "chgPct": -0.35,
+   "price": 8.58,
+   "chgPct": 0,
    "prevClose": 8.58,
    "day": "2026-12-30",
-   "at": 1798664636000,
+   "at": 1798665544000,
    "src": "B3",
    "live": true
   },
   "NATU3": {
-   "price": 3.82,
-   "chgPct": -0.26,
+   "price": 3.85,
+   "chgPct": 0.52,
    "prevClose": 3.83,
    "day": "2026-12-30",
-   "at": 1798664637000,
+   "at": 1798665544000,
    "src": "B3",
    "live": true
   },
   "POMO4": {
-   "price": 3.09,
-   "chgPct": 0.32,
+   "price": 3.08,
+   "chgPct": 0,
    "prevClose": 3.08,
    "day": "2026-12-30",
-   "at": 1798664638000,
+   "at": 1798665545000,
    "src": "B3",
    "live": true
   },
   "SAPR4": {
-   "price": 6.6,
-   "chgPct": 0.46,
+   "price": 6.63,
+   "chgPct": 0.91,
    "prevClose": 6.57,
    "day": "2026-12-30",
-   "at": 1798664638000,
+   "at": 1798665546000,
    "src": "B3",
    "live": true
   }
  },
- "updatedAt": 1798664639126,
+ "updatedAt": 1798665546750,
  "failed": []
 }
